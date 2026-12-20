@@ -1,4 +1,6 @@
-# Mini Mirror
+<p align="center"><img src="assets/icon.png" width="128" height="128" alt="Mini Mirror icon"></p>
+
+<h1 align="center">Mini Mirror</h1>
 
 **Free open-source beta** · OBS plugin that brings your **Meta Quest Link** image directly into OBS, without opening Oculus Mirror.
 
