@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Mini Mirror do, and why would it help you?
+    validations:
+      required: true
