@@ -1,0 +1,45 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! In OBS open the Mini Mirror source settings and click **Copy diagnostics**, then paste it below.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, what did you see instead? Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Start Link  2. Add source  3. ..."
+  - type: textarea
+    id: diag
+    attributes:
+      label: Diagnostics
+      description: Paste the result of "Copy diagnostics".
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options: [Link cable, Air Link, Other]
+    validations:
+      required: true
+  - type: input
+    id: headset
+    attributes:
+      label: Headset & GPU
+      placeholder: "Quest 3, RTX 4070"
+  - type: textarea
+    id: log
+    attributes:
+      label: OBS log (optional)
+      description: OBS → Help → Log Files → Upload Current Log File, paste the link.
